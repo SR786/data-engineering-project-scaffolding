@@ -1,0 +1,14 @@
+-r requirements.txt
+
+# Testing
+pytest==8.0.1
+pytest-cov==4.1.0
+pytest-mock==3.12.0
+moto[s3,dynamodb]==5.0.1       # AWS service mocking
+responses==0.25.0              # HTTP request mocking
+
+# Code quality
+ruff==0.2.2
+mypy==1.8.0
+types-requests==2.31.0.20240218
+types-python-dateutil==2.8.19.20240106

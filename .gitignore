@@ -1,0 +1,61 @@
+# ─── Environment & Secrets ────────────────────────────────────────────────────
+envs/.env.dev
+envs/.env.staging
+envs/.env.prod
+.env
+.env.local
+*.secret
+*.pem
+*.key
+
+# ─── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+*.whl
+
+# ─── Testing & Coverage ───────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+pytest-report.xml
+coverage.xml
+
+# ─── dbt ─────────────────────────────────────────────────────────────────────
+transformation/target/
+transformation/dbt_packages/
+transformation/logs/
+transformation/.user.yml
+
+# ─── Airflow ─────────────────────────────────────────────────────────────────
+logs/
+airflow.db
+airflow-webserver.pid
+
+# ─── Docker ──────────────────────────────────────────────────────────────────
+docker-compose.override.yml
+
+# ─── AWS & Cloud ─────────────────────────────────────────────────────────────
+.aws/credentials
+
+# ─── IDE & OS ─────────────────────────────────────────────────────────────────
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ─── Data Files ──────────────────────────────────────────────────────────────
+*.jsonl
+*.jsonl.gz
+*.csv.gz
+data/local/

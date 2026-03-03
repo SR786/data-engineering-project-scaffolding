@@ -1,0 +1,20 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ShopifyCustomer",
+  "type": "object",
+  "required": ["id", "created_at"],
+  "properties": {
+    "id": { "type": "integer" },
+    "email": { "type": ["string", "null"] },
+    "first_name": { "type": ["string", "null"] },
+    "last_name": { "type": ["string", "null"] },
+    "phone": { "type": ["string", "null"] },
+    "created_at": { "type": "string", "format": "date-time" },
+    "updated_at": { "type": "string", "format": "date-time" },
+    "orders_count": { "type": "integer" },
+    "total_spent": { "type": "string" },
+    "tags": { "type": "string" },
+    "default_address": { "type": ["object", "null"] }
+  },
+  "additionalProperties": true
+}

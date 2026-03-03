@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "VinculumOrder",
+  "type": "object",
+  "required": ["order_id", "order_date"],
+  "properties": {
+    "order_id": { "type": "string" },
+    "order_date": { "type": "string" },
+    "channel": { "type": ["string", "null"] },
+    "status": { "type": ["string", "null"] },
+    "total_amount": { "type": ["number", "null"] },
+    "items": { "type": "array" }
+  },
+  "additionalProperties": true
+}

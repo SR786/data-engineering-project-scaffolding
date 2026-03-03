@@ -1,0 +1,9 @@
+Project Overview:
+- A Data Engineering project required to designed on AWS Ecosystem 
+    where we are required to fetch data from multiple sources such as Shopify, Vinculum, EcomExpress and more.
+- Raw Data needs to be ingested into AWS S3
+- Transformation needs to be implemented using dbt that will fetch data from AWS S3 and store it in Snowflake
+-- Pipeline will be incremental and historical (Past 6 months)
+- We also need to design Sales Data Mart using source's data.
+
+

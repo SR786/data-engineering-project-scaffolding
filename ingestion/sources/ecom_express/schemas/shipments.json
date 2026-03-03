@@ -1,0 +1,16 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "EcomExpressShipment",
+  "type": "object",
+  "required": ["awb_number"],
+  "properties": {
+    "awb_number": { "type": "string" },
+    "order_number": { "type": ["string", "null"] },
+    "status": { "type": ["string", "null"] },
+    "consignee_name": { "type": ["string", "null"] },
+    "consignee_city": { "type": ["string", "null"] },
+    "dispatch_date": { "type": ["string", "null"] },
+    "delivery_date": { "type": ["string", "null"] }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip3 show dbt-core dbt-snowflake apache-airflow snowflake-connector-python)"
+    ]
+  }
+}
