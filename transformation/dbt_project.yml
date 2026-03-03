@@ -1,0 +1,47 @@
+name: stellarmind
+version: "1.0.0"
+config-version: 2
+
+profile: snowflake_stellarmind
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  stellarmind:
+    staging:
+      +materialized: view
+      +tags: ["staging"]
+      shopify:
+        +schema: staging_shopify
+      vinculum:
+        +schema: staging_vinculum
+      ecom_express:
+        +schema: staging_ecom_express
+
+    intermediate:
+      +materialized: ephemeral
+      +tags: ["intermediate"]
+
+    marts:
+      +materialized: table
+      +tags: ["marts"]
+      sales:
+        +schema: marts_sales
+      logistics:
+        +schema: marts_logistics
+
+snapshots:
+  stellarmind:
+    +target_schema: snapshots
+
+seeds:
+  stellarmind:
+    +schema: seeds

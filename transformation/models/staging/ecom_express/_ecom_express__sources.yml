@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: ecom_express_raw
+    description: Raw EcomExpress logistics data from S3 external stage
+    schema: raw_ecom_express
+    tables:
+      - name: shipments
+        description: AWB-level shipment tracking records
+      - name: manifests
+        description: Dispatch manifests
+      - name: ndr
+        description: Non-Delivery Reports

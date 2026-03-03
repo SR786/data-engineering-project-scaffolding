@@ -1,0 +1,19 @@
+version: 2
+
+sources:
+  - name: shopify_raw
+    description: Raw Shopify data loaded from S3 external stage into Snowflake
+    schema: raw_shopify
+    tables:
+      - name: orders
+        description: Raw Shopify orders
+        loaded_at_field: _loaded_at
+        freshness:
+          warn_after: { count: 25, period: hour }
+          error_after: { count: 49, period: hour }
+      - name: products
+        description: Raw Shopify products catalogue
+      - name: customers
+        description: Raw Shopify customers
+      - name: inventory
+        description: Raw Shopify inventory levels

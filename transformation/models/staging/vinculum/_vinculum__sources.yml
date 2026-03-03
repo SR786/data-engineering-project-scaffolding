@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: vinculum_raw
+    description: Raw Vinculum OMS data loaded from S3 external stage
+    schema: raw_vinculum
+    tables:
+      - name: orders
+        description: Raw Vinculum orders
+      - name: returns
+        description: Raw Vinculum returns and RMAs
+      - name: inventory
+        description: Raw Vinculum warehouse inventory

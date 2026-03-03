@@ -1,0 +1,35 @@
+version: 2
+
+models:
+  - name: stg_shopify__orders
+    description: Cleaned and typed Shopify orders — one row per order
+    columns:
+      - name: order_id
+        description: Shopify order ID (primary key)
+        tests: [unique, not_null]
+      - name: created_at
+        tests: [not_null]
+      - name: financial_status
+        tests:
+          - accepted_values:
+              values: [pending, authorized, partially_paid, paid, partially_refunded, refunded, voided]
+      - name: total_price_gbp
+        tests: [not_null]
+
+  - name: stg_shopify__customers
+    description: Cleaned Shopify customers
+    columns:
+      - name: customer_id
+        tests: [unique, not_null]
+
+  - name: stg_shopify__products
+    description: Cleaned Shopify product catalogue
+    columns:
+      - name: product_id
+        tests: [unique, not_null]
+
+  - name: stg_shopify__inventory
+    description: Shopify inventory levels by location and variant
+    columns:
+      - name: inventory_item_id
+        tests: [not_null]
